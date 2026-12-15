@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,55:161B22,100:238636&text=Akhil%20Patel&fontColor=F0F6FC&fontSize=58&fontAlignY=38&desc=Frontend%20%7C%20Shopify%20%7C%20WordPress%20Developer&descColor=58A6FF&descSize=19&descAlignY=60" width="100%" alt="Akhil Patel - Frontend, Shopify and WordPress Developer" />
   
   <h2>Building Modern Websites & Ecommerce Experiences</h2>
@@ -7,7 +7,7 @@
     I turn ideas into responsive, functional and engaging digital experiences.
   </p>
   
-  <a href="https://akhil-patel.netlify.app/">
+  <a href="https://akhilpateldev.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/akhilpatel019">
@@ -104,7 +104,7 @@ My development approach focuses on:
       <p>
         My personal developer portfolio showcasing my technical skills, development work and professional profile.
       </p>
-      <a href="https://akhil-patel.netlify.app/">
+      <a href="https://akhilpateldev.netlify.app/">
         <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio" />
       </a>
       <a href="https://github.com/akhilpatel019">
@@ -128,7 +128,9 @@ Want to explore more? Check out my [GitHub repositories](https://github.com/akhi
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akhilpatel019&bg_color=0d1117&color=58a6ff&line=3fb950&point=f0f6fc&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <a href="https://github.com/akhilpatel019">
+    <img src="https://ghchart.rshah.org/238636/akhilpatel019" width="100%" alt="GitHub contribution graph" />
+  </a>
 </div>
 
 ## Currently Learning & Exploring
@@ -147,7 +149,7 @@ I'm continuously improving my development skills and exploring new technologies.
 I'm always interested in connecting with developers, exploring interesting projects and learning new things.
 
 <div align="center">
-  <a href="https://akhil-patel.netlify.app/">
+  <a href="https://akhilpateldev.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/akhilpatel019">
